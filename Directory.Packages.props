@@ -22,7 +22,7 @@
     <PackageVersion Include="OpenTelemetry.Instrumentation.EntityFrameworkCore" Version="1.15.1-beta.1" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.15.1" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.15.1" />
-    <PackageVersion Include="WolverineFx" Version="5.35.2" />
+    <PackageVersion Include="WolverineFx" Version="6.15.0" />
     <PackageVersion Include="WolverineFx.EntityFrameworkCore" Version="5.35.2" />
     <PackageVersion Include="WolverineFx.Postgresql" Version="5.35.2" />
     <PackageVersion Include="WolverineFx.RabbitMQ" Version="5.35.2" />
